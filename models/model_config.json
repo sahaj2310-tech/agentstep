@@ -1,0 +1,42 @@
+{
+  "model": "xlm-roberta-large, FGM adversarial training + distillation, vocab-pruned",
+  "version": "1.0.0",
+  "macro_f1": 0.7826,
+  "serialization": "v1",
+  "max_length": 384,
+  "label_order": [
+    "read_file",
+    "grep_search",
+    "list_directory",
+    "glob_pattern",
+    "edit_file",
+    "write_file",
+    "apply_patch",
+    "run_bash",
+    "run_tests",
+    "lint_or_typecheck",
+    "ask_user",
+    "plan_task",
+    "web_search",
+    "respond_only"
+  ],
+  "has_encoder": true,
+  "has_gbm": false,
+  "w_encoder": 1.0,
+  "class_weights": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ]
+}

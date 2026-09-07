@@ -1,0 +1,52 @@
+# ---------------------------------------------------------------------------
+# Model weights and datasets — kept locally, never committed.
+# See README "Getting the model weights" and "Dataset".
+# ---------------------------------------------------------------------------
+
+# Fine-tuned encoder weights (~626 MB; GitHub caps files at 100 MB)
+models/encoder/model.safetensors
+
+# Optional gradient-boosting artifacts, only present in blended builds
+models/gbm.json
+models/text_vectorizer.pkl
+
+# Session datasets and label files are not redistributed with this repo
+data/
+!data/.gitkeep
+
+# ---------------------------------------------------------------------------
+# Outputs
+# ---------------------------------------------------------------------------
+output/
+predictions.csv
+*.zip
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---------------------------------------------------------------------------
+# Editors / OS
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# Generated documents
+*.docx
+~$*.docx

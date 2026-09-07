@@ -1,0 +1,56 @@
+{
+  "id": "sess_example-step_04",
+  "session_meta": {
+    "user_tier": "pro",
+    "language_pref": "en",
+    "workspace": {
+      "language_mix": {
+        "py": 0.71,
+        "yaml": 0.16,
+        "md": 0.13
+      },
+      "loc": 24310,
+      "git_dirty": true,
+      "open_files": [
+        "src/auth/session.py",
+        "tests/test_auth.py"
+      ],
+      "last_ci_status": "failed"
+    },
+    "budget_tokens_remaining": 88400,
+    "turn_index": 4,
+    "elapsed_session_sec": 612
+  },
+  "history": [
+    {
+      "role": "user",
+      "content": "the auth tests started failing after my last change"
+    },
+    {
+      "role": "assistant_action",
+      "name": "run_tests",
+      "args": {
+        "target": "tests/test_auth.py"
+      },
+      "result_summary": "3 failed, 18 passed"
+    },
+    {
+      "role": "assistant_action",
+      "name": "read_file",
+      "args": {
+        "path": "tests/test_auth.py"
+      },
+      "result_summary": "ok, 240 lines"
+    },
+    {
+      "role": "assistant_action",
+      "name": "grep_search",
+      "args": {
+        "pattern": "expires_at",
+        "scope": "src/auth"
+      },
+      "result_summary": "7 matches in 2 files"
+    }
+  ],
+  "current_prompt": "looks like the token expiry is off by an hour — fix it"
+}
