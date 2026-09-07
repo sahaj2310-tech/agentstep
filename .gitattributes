@@ -1,0 +1,15 @@
+# Normalize line endings
+* text=auto eol=lf
+*.py    text eol=lf
+*.md    text eol=lf
+*.json  text eol=lf
+*.csv   text eol=lf
+*.jsonl text eol=lf
+
+# Binary model assets — never diff or CRLF-mangle these
+*.safetensors  binary
+*.model        binary
+*.pkl          binary
+
+# Large generated assets: collapse in PR diffs
+models/encoder/tokenizer.json  linguist-generated=true -diff
