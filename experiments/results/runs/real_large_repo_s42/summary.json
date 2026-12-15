@@ -1,0 +1,70 @@
+{
+  "tag": "real_large_repo_s42",
+  "args": {
+    "corpus": "real",
+    "real_path": "~\\.agentstep_work\\real\\snapshots.jsonl",
+    "model": "FacebookAI/xlm-roberta-large",
+    "scheme": "v1",
+    "split": "repo",
+    "prune": 1,
+    "seed": 42,
+    "lr": 1e-05,
+    "weight_decay": 0.01,
+    "warmup": 0.06,
+    "epochs": 2,
+    "batch": 16,
+    "max_len": 512,
+    "max_fit": 0,
+    "save_model": 0,
+    "grad_ckpt": 1,
+    "tag": "real_large_repo_s42"
+  },
+  "device": "NVIDIA GeForce RTX 3060",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.16.1",
+  "rows": {
+    "fit": 48420,
+    "val": 6948,
+    "test": 14532
+  },
+  "truncated_share": 0.22623748211731046,
+  "tokens_mean": 404.80070100143064,
+  "tokens_max": 512,
+  "params": 320591886,
+  "params_full": 559904782,
+  "vocab": 16298,
+  "vocab_full": 250002,
+  "oov": {
+    "fit": 0.0,
+    "val": 0.006566706721024674,
+    "test": 0.0053735574116288215
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.5490456559942656,
+      "train_seconds": 3502.339992046356,
+      "val_accuracy": 0.4923719055843408,
+      "val_macro_f1": 0.40351457849701766
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.3258478303725736,
+      "train_seconds": 4021.150645971298,
+      "val_accuracy": 0.5207253886010362,
+      "val_macro_f1": 0.4584947918711982
+    }
+  ],
+  "best": {
+    "epoch": 2,
+    "macro_f1": 0.4584947918711982,
+    "accuracy": 0.5207253886010362
+  },
+  "test": {
+    "accuracy": 0.5087393338838425,
+    "macro_f1": 0.4000972286202062
+  },
+  "test_other_schemes": {},
+  "peak_gpu_gib": 5.23608922958374,
+  "wall_seconds": 8571.807218551636
+}

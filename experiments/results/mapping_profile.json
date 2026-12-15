@@ -1,0 +1,34 @@
+{
+  "pool_turns": 87036,
+  "sample": 400,
+  "sample_labels": {
+    "run_bash": 120,
+    "read_file": 59,
+    "write_file": 40,
+    "edit_file": 38,
+    "grep_search": 38,
+    "run_tests": 35,
+    "plan_task": 22,
+    "list_directory": 15,
+    "glob_pattern": 13,
+    "lint_or_typecheck": 10,
+    "respond_only": 10
+  },
+  "sample_compound": 212,
+  "bash_calls": 2197277,
+  "compound_share_of_bash": 0.9804567198400566,
+  "compound_first_last_disagree_share": 0.0098800790034976,
+  "run_bash_programs": {
+    "python_script": 0.5687449476076446,
+    "python_inline": 0.20309473330994615,
+    "git": 0.09359699830697192,
+    "file_ops": 0.052828958406418255,
+    "other": 0.05049055869926635,
+    "install": 0.025497422326617145,
+    "print": 0.005149627076247274,
+    "navigation_only": 0.0005967542668883364
+  },
+  "run_bash_total": 1049008,
+  "lastprog_changed_snapshots": 336,
+  "lastprog_changed_share": 0.0048068669527896995
+}

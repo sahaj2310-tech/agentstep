@@ -1,0 +1,77 @@
+{
+  "tag": "real_base_repo_s43",
+  "args": {
+    "corpus": "real",
+    "real_path": "~\\.agentstep_work\\real\\snapshots.jsonl",
+    "model": "FacebookAI/xlm-roberta-base",
+    "scheme": "v1",
+    "split": "repo",
+    "prune": 1,
+    "seed": 43,
+    "lr": 3e-05,
+    "weight_decay": 0.01,
+    "warmup": 0.06,
+    "epochs": 3,
+    "batch": 16,
+    "max_len": 512,
+    "max_fit": 0,
+    "save_model": 0,
+    "grad_ckpt": 0,
+    "tag": "real_base_repo_s43"
+  },
+  "device": "NVIDIA GeForce RTX 3060",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.16.1",
+  "rows": {
+    "fit": 48420,
+    "val": 6948,
+    "test": 14532
+  },
+  "truncated_share": 0.22623748211731046,
+  "tokens_mean": 404.80070100143064,
+  "tokens_max": 512,
+  "params": 98569742,
+  "params_full": 278054414,
+  "vocab": 16298,
+  "vocab_full": 250002,
+  "oov": {
+    "fit": 0.0,
+    "val": 0.006566706721024674,
+    "test": 0.0053735574116288215
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.6010399532633248,
+      "train_seconds": 880.7638747692108,
+      "val_accuracy": 0.4704951065054692,
+      "val_macro_f1": 0.38667760219534164
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.3786524134349942,
+      "train_seconds": 863.5853881835938,
+      "val_accuracy": 0.506188831318365,
+      "val_macro_f1": 0.42051501700950283
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.2945050715021436,
+      "train_seconds": 882.3150725364685,
+      "val_accuracy": 0.5230282095567069,
+      "val_macro_f1": 0.46050358333974273
+    }
+  ],
+  "best": {
+    "epoch": 3,
+    "macro_f1": 0.46050358333974273,
+    "accuracy": 0.5230282095567069
+  },
+  "test": {
+    "accuracy": 0.5110789980732178,
+    "macro_f1": 0.4031991110162774
+  },
+  "test_other_schemes": {},
+  "peak_gpu_gib": 4.508560657501221,
+  "wall_seconds": 2854.8584179878235
+}

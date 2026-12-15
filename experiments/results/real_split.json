@@ -1,0 +1,102 @@
+{
+  "snapshots": 69900,
+  "runs": 5825,
+  "issues": 550,
+  "repositories": 359,
+  "label_share": {
+    "run_bash": 0.24622317596566523,
+    "plan_task": 0.05608011444921316,
+    "grep_search": 0.11271816881258942,
+    "read_file": 0.2109585121602289,
+    "write_file": 0.08702432045779686,
+    "run_tests": 0.11814020028612303,
+    "list_directory": 0.04759656652360515,
+    "glob_pattern": 0.029012875536480687,
+    "edit_file": 0.07505007153075823,
+    "respond_only": 0.01602288984263233,
+    "lint_or_typecheck": 0.00117310443490701
+  },
+  "hangul_share": 0.0,
+  "splits": {
+    "repo": {
+      "fit": {
+        "rows": 48420,
+        "runs": 4035,
+        "issues": 390,
+        "repositories": 252
+      },
+      "val": {
+        "rows": 6948,
+        "runs": 579,
+        "issues": 52,
+        "repositories": 32
+      },
+      "test": {
+        "rows": 14532,
+        "runs": 1211,
+        "issues": 108,
+        "repositories": 75
+      },
+      "test_rows_with_seen_issue": 0.0,
+      "test_rows_with_seen_repo": 0.0
+    },
+    "instance": {
+      "test": {
+        "rows": 14052,
+        "runs": 1171,
+        "issues": 112,
+        "repositories": 83
+      },
+      "fit": {
+        "rows": 49824,
+        "runs": 4152,
+        "issues": 389,
+        "repositories": 275
+      },
+      "val": {
+        "rows": 6024,
+        "runs": 502,
+        "issues": 49,
+        "repositories": 48
+      },
+      "test_rows_with_seen_issue": 0.0,
+      "test_rows_with_seen_repo": 0.47224594363791633
+    },
+    "traj": {
+      "test": {
+        "rows": 14100,
+        "runs": 1175,
+        "issues": 481,
+        "repositories": 335
+      },
+      "fit": {
+        "rows": 50208,
+        "runs": 4184,
+        "issues": 550,
+        "repositories": 359
+      },
+      "val": {
+        "rows": 5592,
+        "runs": 466,
+        "issues": 306,
+        "repositories": 224
+      },
+      "test_rows_with_seen_issue": 1.0,
+      "test_rows_with_seen_repo": 1.0
+    },
+    "row": {
+      "val": {
+        "rows": 5547
+      },
+      "fit": {
+        "rows": 50220
+      },
+      "test": {
+        "rows": 14133
+      },
+      "test_rows_with_seen_run": 1.0,
+      "test_rows_with_seen_issue": 1.0,
+      "test_rows_with_seen_repo": 1.0
+    }
+  }
+}

@@ -340,8 +340,8 @@ def build_parser() -> argparse.ArgumentParser:
   agentstep predict examples/session.json
   agentstep predict -p "the auth tests are failing, take a look"
   agentstep predict session.json --json --top 14
-  agentstep score sessions.jsonl -o predictions.csv
-  agentstep score sessions.jsonl -o out.csv --labels labels.csv
+  agentstep score data/test.jsonl -o predictions.csv
+  agentstep score data/test.jsonl -o out.csv --labels data/train_labels.csv
   agentstep autolabel logs.jsonl -o labels.csv
   agentstep info
 """)

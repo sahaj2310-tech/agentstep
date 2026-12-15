@@ -1,0 +1,36 @@
+{
+  "source": "nebius/SWE-agent-trajectories",
+  "issue_fraction": 0.07,
+  "runs": 5683,
+  "issues": 233,
+  "repositories": 166,
+  "runs_per_issue_mean": 24.390557939914164,
+  "resolved_share": 0.19461551997184587,
+  "snapshots": 61319,
+  "models": {
+    "swe-agent-llama-70b": 5350,
+    "swe-agent-llama-8b": 247,
+    "swe-agent-llama-405b": 86
+  },
+  "label_share": {
+    "edit_file": 0.29116587028490354,
+    "read_file": 0.21424028441429246,
+    "run_bash": 0.18196643780883576,
+    "grep_search": 0.12536081801725404,
+    "respond_only": 0.050962996787292686,
+    "write_file": 0.04558130432655458,
+    "list_directory": 0.04261321939366265,
+    "glob_pattern": 0.039563593665911057,
+    "run_tests": 0.007550677604005284,
+    "lint_or_typecheck": 0.0009947976972879532
+  },
+  "full_corpus": {
+    "runs": 80035,
+    "issues": 3591,
+    "repositories": 1276,
+    "turns": 2115623,
+    "turns_mean": 26.433722746298493,
+    "turns_max": 408,
+    "actions_observed": 11
+  }
+}

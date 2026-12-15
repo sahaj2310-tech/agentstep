@@ -1,0 +1,102 @@
+{
+  "run": "sim_large_long_s42",
+  "params_pruned": 312006670,
+  "params_full": 559904782,
+  "fp16_mb_pruned": 595.1054954528809,
+  "fp16_mb_full": 1067.9336204528809,
+  "cpu": "Intel64 Family 6 Model 191 Stepping 2, GenuineIntel",
+  "threads": 10,
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "n_gpu": 512,
+  "n_cpu": 32,
+  "rows": [
+    {
+      "model": "pruned",
+      "device": "gpu_fp16",
+      "batch": 1,
+      "ms_per_snapshot": 10.52618242187009
+    },
+    {
+      "model": "pruned",
+      "device": "gpu_fp16",
+      "batch": 8,
+      "ms_per_snapshot": 6.7309531250430155
+    },
+    {
+      "model": "pruned",
+      "device": "gpu_fp16",
+      "batch": 32,
+      "ms_per_snapshot": 6.376577929700034
+    },
+    {
+      "model": "pruned",
+      "device": "gpu_fp16",
+      "batch": 64,
+      "ms_per_snapshot": 6.426352929679524
+    },
+    {
+      "model": "pruned",
+      "device": "cpu_fp32",
+      "batch": 1,
+      "ms_per_snapshot": 326.08075625012134
+    },
+    {
+      "model": "pruned",
+      "device": "cpu_fp32",
+      "batch": 8,
+      "ms_per_snapshot": 300.31835937552387
+    },
+    {
+      "model": "pruned",
+      "device": "cpu_fp32",
+      "batch": 32,
+      "ms_per_snapshot": 413.91844999998284
+    },
+    {
+      "model": "full",
+      "device": "gpu_fp16",
+      "batch": 1,
+      "ms_per_snapshot": 10.832216601556865
+    },
+    {
+      "model": "full",
+      "device": "gpu_fp16",
+      "batch": 8,
+      "ms_per_snapshot": 6.722003320305703
+    },
+    {
+      "model": "full",
+      "device": "gpu_fp16",
+      "batch": 32,
+      "ms_per_snapshot": 6.377326562528651
+    },
+    {
+      "model": "full",
+      "device": "gpu_fp16",
+      "batch": 64,
+      "ms_per_snapshot": 6.425421093751993
+    },
+    {
+      "model": "full",
+      "device": "cpu_fp32",
+      "batch": 1,
+      "ms_per_snapshot": 334.1839999993681
+    },
+    {
+      "model": "full",
+      "device": "cpu_fp32",
+      "batch": 8,
+      "ms_per_snapshot": 320.9740593756578
+    },
+    {
+      "model": "full",
+      "device": "cpu_fp32",
+      "batch": 32,
+      "ms_per_snapshot": 434.7705687496273
+    }
+  ],
+  "twin_max_abs_logit_diff": 0.0,
+  "twin_argmax_agreement": 1.0,
+  "peak_gpu_mb_pruned": 998.52978515625,
+  "peak_gpu_mb_full": 1472.06884765625
+}

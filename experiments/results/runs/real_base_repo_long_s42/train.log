@@ -1,0 +1,141 @@
+rows: fit 48420 | val 6948 | test 14532
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 6698.32it/s]
+[transformers] [1mXLMRobertaForSequenceClassification LOAD REPORT[0m from: FacebookAI/xlm-roberta-base
+Key                         | Status     | 
+----------------------------+------------+-
+lm_head.dense.bias          | UNEXPECTED | 
+roberta.pooler.dense.bias   | UNEXPECTED | 
+lm_head.layer_norm.weight   | UNEXPECTED | 
+lm_head.dense.weight        | UNEXPECTED | 
+lm_head.layer_norm.bias     | UNEXPECTED | 
+roberta.pooler.dense.weight | UNEXPECTED | 
+lm_head.bias                | UNEXPECTED | 
+classifier.out_proj.bias    | MISSING    | 
+classifier.dense.bias       | MISSING    | 
+classifier.dense.weight     | MISSING    | 
+classifier.out_proj.weight  | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+params 98569742 (full 278054414), vocab 16298 (full 250002), oov {'fit': 0.0, 'val': 0.006566706721024674, 'test': 0.0053735574116288215}
+epoch 1 batch 200/3027 loss 2.3883  57.5 rows/s
+epoch 1 batch 400/3027 loss 2.2540  57.4 rows/s
+epoch 1 batch 600/3027 loss 2.1349  57.4 rows/s
+epoch 1 batch 800/3027 loss 2.0436  57.4 rows/s
+epoch 1 batch 1000/3027 loss 1.9738  57.5 rows/s
+epoch 1 batch 1200/3027 loss 1.9121  57.6 rows/s
+epoch 1 batch 1400/3027 loss 1.8658  57.5 rows/s
+epoch 0.50  val acc 0.4306  macroF1 0.3331
+epoch 1 batch 1600/3027 loss 1.8261  53.7 rows/s
+epoch 1 batch 1800/3027 loss 1.7928  54.1 rows/s
+epoch 1 batch 2000/3027 loss 1.7620  54.5 rows/s
+epoch 1 batch 2200/3027 loss 1.7400  54.9 rows/s
+epoch 1 batch 2400/3027 loss 1.7207  55.1 rows/s
+epoch 1 batch 2600/3027 loss 1.7024  55.2 rows/s
+epoch 1 batch 2800/3027 loss 1.6828  55.4 rows/s
+epoch 1 batch 3000/3027 loss 1.6692  55.5 rows/s
+epoch 1 batch 3027/3027 loss 1.6668  55.5 rows/s
+epoch 1.00  val acc 0.4634  macroF1 0.3268
+epoch 2 batch 200/3027 loss 1.4142  58.1 rows/s
+epoch 2 batch 400/3027 loss 1.4129  58.7 rows/s
+epoch 2 batch 600/3027 loss 1.4131  57.8 rows/s
+epoch 2 batch 800/3027 loss 1.4209  57.6 rows/s
+epoch 2 batch 1000/3027 loss 1.4243  57.7 rows/s
+epoch 2 batch 1200/3027 loss 1.4178  57.4 rows/s
+epoch 2 batch 1400/3027 loss 1.4190  57.2 rows/s
+epoch 1.50  val acc 0.4836  macroF1 0.3910
+epoch 2 batch 1600/3027 loss 1.4159  53.4 rows/s
+epoch 2 batch 1800/3027 loss 1.4136  53.9 rows/s
+epoch 2 batch 2000/3027 loss 1.4104  54.4 rows/s
+epoch 2 batch 2200/3027 loss 1.4074  54.7 rows/s
+epoch 2 batch 2400/3027 loss 1.4075  54.9 rows/s
+epoch 2 batch 2600/3027 loss 1.4065  55.1 rows/s
+epoch 2 batch 2800/3027 loss 1.4079  55.2 rows/s
+epoch 2 batch 3000/3027 loss 1.4066  55.5 rows/s
+epoch 2 batch 3027/3027 loss 1.4066  55.5 rows/s
+epoch 2.00  val acc 0.4906  macroF1 0.3826
+epoch 3 batch 200/3027 loss 1.3529  58.1 rows/s
+epoch 3 batch 400/3027 loss 1.3588  57.9 rows/s
+epoch 3 batch 600/3027 loss 1.3553  57.9 rows/s
+epoch 3 batch 800/3027 loss 1.3580  57.9 rows/s
+epoch 3 batch 1000/3027 loss 1.3565  58.1 rows/s
+epoch 3 batch 1200/3027 loss 1.3514  58.0 rows/s
+epoch 3 batch 1400/3027 loss 1.3525  57.9 rows/s
+epoch 2.50  val acc 0.5109  macroF1 0.4239
+epoch 3 batch 1600/3027 loss 1.3506  54.0 rows/s
+epoch 3 batch 1800/3027 loss 1.3473  54.3 rows/s
+epoch 3 batch 2000/3027 loss 1.3462  54.5 rows/s
+epoch 3 batch 2200/3027 loss 1.3421  54.9 rows/s
+epoch 3 batch 2400/3027 loss 1.3371  55.1 rows/s
+epoch 3 batch 2600/3027 loss 1.3385  55.3 rows/s
+epoch 3 batch 2800/3027 loss 1.3397  55.5 rows/s
+epoch 3 batch 3000/3027 loss 1.3388  55.5 rows/s
+epoch 3 batch 3027/3027 loss 1.3387  55.6 rows/s
+epoch 3.00  val acc 0.5068  macroF1 0.4390
+epoch 4 batch 200/3027 loss 1.2944  57.0 rows/s
+epoch 4 batch 400/3027 loss 1.3037  56.9 rows/s
+epoch 4 batch 600/3027 loss 1.3021  57.1 rows/s
+epoch 4 batch 800/3027 loss 1.2948  57.4 rows/s
+epoch 4 batch 1000/3027 loss 1.2936  57.2 rows/s
+epoch 4 batch 1200/3027 loss 1.2905  57.2 rows/s
+epoch 4 batch 1400/3027 loss 1.2889  57.3 rows/s
+epoch 3.50  val acc 0.5115  macroF1 0.4272
+epoch 4 batch 1600/3027 loss 1.2918  53.4 rows/s
+epoch 4 batch 1800/3027 loss 1.2876  53.9 rows/s
+epoch 4 batch 2000/3027 loss 1.2881  54.2 rows/s
+epoch 4 batch 2200/3027 loss 1.2848  54.4 rows/s
+epoch 4 batch 2400/3027 loss 1.2863  54.6 rows/s
+epoch 4 batch 2600/3027 loss 1.2875  54.7 rows/s
+epoch 4 batch 2800/3027 loss 1.2864  55.0 rows/s
+epoch 4 batch 3000/3027 loss 1.2844  55.2 rows/s
+epoch 4 batch 3027/3027 loss 1.2842  55.2 rows/s
+epoch 4.00  val acc 0.5173  macroF1 0.4447
+epoch 5 batch 200/3027 loss 1.2413  56.7 rows/s
+epoch 5 batch 400/3027 loss 1.2316  57.3 rows/s
+epoch 5 batch 600/3027 loss 1.2309  57.7 rows/s
+epoch 5 batch 800/3027 loss 1.2317  57.9 rows/s
+epoch 5 batch 1000/3027 loss 1.2375  57.6 rows/s
+epoch 5 batch 1200/3027 loss 1.2349  57.5 rows/s
+epoch 5 batch 1400/3027 loss 1.2331  57.4 rows/s
+epoch 4.50  val acc 0.5151  macroF1 0.4254
+epoch 5 batch 1600/3027 loss 1.2375  53.5 rows/s
+epoch 5 batch 1800/3027 loss 1.2392  54.0 rows/s
+epoch 5 batch 2000/3027 loss 1.2378  54.4 rows/s
+epoch 5 batch 2200/3027 loss 1.2342  54.8 rows/s
+epoch 5 batch 2400/3027 loss 1.2356  55.0 rows/s
+epoch 5 batch 2600/3027 loss 1.2319  55.2 rows/s
+epoch 5 batch 2800/3027 loss 1.2332  55.5 rows/s
+epoch 5 batch 3000/3027 loss 1.2320  55.6 rows/s
+epoch 5 batch 3027/3027 loss 1.2314  55.6 rows/s
+epoch 5.00  val acc 0.5248  macroF1 0.4607
+epoch 6 batch 200/3027 loss 1.1741  58.0 rows/s
+epoch 6 batch 400/3027 loss 1.1825  57.6 rows/s
+epoch 6 batch 600/3027 loss 1.1966  57.2 rows/s
+epoch 6 batch 800/3027 loss 1.1900  57.7 rows/s
+epoch 6 batch 1000/3027 loss 1.1917  57.4 rows/s
+epoch 6 batch 1200/3027 loss 1.1887  57.5 rows/s
+epoch 6 batch 1400/3027 loss 1.1813  57.9 rows/s
+epoch 5.50  val acc 0.5237  macroF1 0.4553
+epoch 6 batch 1600/3027 loss 1.1794  54.0 rows/s
+epoch 6 batch 1800/3027 loss 1.1777  54.4 rows/s
+epoch 6 batch 2000/3027 loss 1.1751  54.8 rows/s
+epoch 6 batch 2200/3027 loss 1.1773  55.0 rows/s
+epoch 6 batch 2400/3027 loss 1.1771  55.2 rows/s
+epoch 6 batch 2600/3027 loss 1.1728  55.5 rows/s
+epoch 6 batch 2800/3027 loss 1.1708  55.7 rows/s
+epoch 6 batch 3000/3027 loss 1.1683  55.8 rows/s
+epoch 6 batch 3027/3027 loss 1.1679  55.8 rows/s
+epoch 6.00  val acc 0.5203  macroF1 0.4482
+epoch 7 batch 200/3027 loss 1.0850  59.2 rows/s
+epoch 7 batch 400/3027 loss 1.0774  59.0 rows/s
+epoch 7 batch 600/3027 loss 1.0878  58.6 rows/s
+epoch 7 batch 800/3027 loss 1.0952  58.4 rows/s
+epoch 7 batch 1000/3027 loss 1.0954  58.0 rows/s
+epoch 7 batch 1200/3027 loss 1.0944  58.0 rows/s
+epoch 7 batch 1400/3027 loss 1.0996  57.9 rows/s
+epoch 6.50  val acc 0.5210  macroF1 0.4523
+early stop after 3 evaluations without improvement
+TEST acc 0.5108 macroF1 0.3991 | best epoch 5 | 100.0 min

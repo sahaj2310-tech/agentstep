@@ -1,0 +1,60 @@
+{
+  "source": "nebius/SWE-rebench-openhands-trajectories",
+  "trajectories": 67074,
+  "empty": 0,
+  "resolved_share": 0.4794853445448311,
+  "issues": 6306,
+  "repositories": 1823,
+  "trajectories_per_issue_mean": 10.636536631779258,
+  "turns_total": 4316962,
+  "turns_per_trajectory": {
+    "mean": 64.36118317082625,
+    "median": 61,
+    "max": 100
+  },
+  "label_distribution": {
+    "run_bash": 1049008,
+    "read_file": 941679,
+    "grep_search": 507249,
+    "run_tests": 479505,
+    "write_file": 375836,
+    "edit_file": 339566,
+    "plan_task": 237395,
+    "list_directory": 195188,
+    "glob_pattern": 126674,
+    "respond_only": 60955,
+    "lint_or_typecheck": 3906,
+    "apply_patch": 1
+  },
+  "tool_calls": {
+    "execute_bash": 2197279,
+    "str_replace_editor": 1821337,
+    "think": 180365,
+    "finish": 60749,
+    "task_tracker": 57030
+  },
+  "text_only_turns_mid": 185,
+  "text_only_turns_last": 21,
+  "multi_call_turns": 4,
+  "recovery": {
+    "raw": {
+      "resolved": 4249888,
+      "correct": 4249701,
+      "precision": 0.9999559988404401,
+      "coverage": 0.9844626846379467,
+      "ceiling": 0.9844626846379467
+    },
+    "per_turn": {
+      "resolved": 4249888,
+      "correct": 4249888,
+      "precision": 1.0,
+      "coverage": 0.9844626846379467,
+      "ceiling": 0.9844626846379467
+    }
+  },
+  "modeling_set": {
+    "issue_fraction": 0.08,
+    "steps_per_trajectory": 12,
+    "snapshots": 69900
+  }
+}
