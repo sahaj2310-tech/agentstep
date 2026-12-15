@@ -1,0 +1,93 @@
+{
+  "tag": "sim_base_v1_s42",
+  "args": {
+    "corpus": "sim",
+    "real_path": "~\\.agentstep_work\\real\\snapshots.jsonl",
+    "model": "FacebookAI/xlm-roberta-base",
+    "scheme": "v1",
+    "split": "group",
+    "prune": 1,
+    "seed": 42,
+    "lr": 3e-05,
+    "weight_decay": 0.01,
+    "warmup": 0.06,
+    "epochs": 3,
+    "batch": 16,
+    "max_len": 384,
+    "max_fit": 0,
+    "save_model": 0,
+    "grad_ckpt": 0,
+    "tag": "sim_base_v1_s42"
+  },
+  "device": "NVIDIA GeForce RTX 3060",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.16.1",
+  "rows": {
+    "fit": 50778,
+    "val": 5487,
+    "test": 13735
+  },
+  "truncated_share": 0.0,
+  "tokens_mean": 178.06632857142858,
+  "tokens_max": 324,
+  "params": 92130830,
+  "params_full": 278054414,
+  "vocab": 7914,
+  "vocab_full": 250002,
+  "oov": {
+    "fit": 0.0,
+    "val": 0.00015803689443135452,
+    "test": 0.00017011803165258626,
+    "test_v2": 0.0021883921082497836,
+    "test_v3": 0.0057851177809100035,
+    "test_v4": 0.03592438301624153
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.4396097818813214,
+      "train_seconds": 389.28174090385437,
+      "val_accuracy": 0.6710406415163113,
+      "val_macro_f1": 0.6243291796023261
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.7931163927686985,
+      "train_seconds": 387.2148132324219,
+      "val_accuracy": 0.7005649717514124,
+      "val_macro_f1": 0.6822734100768183
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.7087485869861709,
+      "train_seconds": 387.0314338207245,
+      "val_accuracy": 0.7127756515400037,
+      "val_macro_f1": 0.6957159964628559
+    }
+  ],
+  "best": {
+    "epoch": 3,
+    "macro_f1": 0.6957159964628559,
+    "accuracy": 0.7127756515400037
+  },
+  "test": {
+    "accuracy": 0.7108846013833273,
+    "macro_f1": 0.6901353601679704
+  },
+  "test_other_schemes": {
+    "v2": {
+      "accuracy": 0.6493629413906079,
+      "macro_f1": 0.6394021715859342
+    },
+    "v3": {
+      "accuracy": 0.489188205314889,
+      "macro_f1": 0.46917906622673805
+    },
+    "v4": {
+      "accuracy": 0.3815070986530761,
+      "macro_f1": 0.3919062667830295
+    }
+  },
+  "peak_gpu_gib": 3.2745041847229004,
+  "wall_seconds": 1383.6427714824677
+}

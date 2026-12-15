@@ -1,0 +1,86 @@
+{
+  "tag": "sim_base_v1_s42_full",
+  "args": {
+    "corpus": "sim",
+    "real_path": "~\\.agentstep_work\\real\\snapshots.jsonl",
+    "model": "FacebookAI/xlm-roberta-base",
+    "scheme": "v1",
+    "split": "group",
+    "prune": 0,
+    "seed": 42,
+    "lr": 3e-05,
+    "weight_decay": 0.01,
+    "warmup": 0.06,
+    "epochs": 3,
+    "batch": 16,
+    "max_len": 384,
+    "max_fit": 0,
+    "save_model": 0,
+    "grad_ckpt": 0,
+    "tag": "sim_base_v1_s42_full"
+  },
+  "device": "NVIDIA GeForce RTX 3060",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.16.1",
+  "rows": {
+    "fit": 50778,
+    "val": 5487,
+    "test": 13735
+  },
+  "truncated_share": 0.0,
+  "tokens_mean": 178.06632857142858,
+  "tokens_max": 324,
+  "params": 278054414,
+  "params_full": 278054414,
+  "vocab": 250002,
+  "vocab_full": 250002,
+  "oov": {},
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.3648677757930219,
+      "train_seconds": 465.06667828559875,
+      "val_accuracy": 0.6719518862766539,
+      "val_macro_f1": 0.6035853844603966
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.7979290312218954,
+      "train_seconds": 464.8542537689209,
+      "val_accuracy": 0.7000182248952068,
+      "val_macro_f1": 0.6797173914885477
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.7083608122695318,
+      "train_seconds": 464.72742319107056,
+      "val_accuracy": 0.7156916347731,
+      "val_macro_f1": 0.702531243322011
+    }
+  ],
+  "best": {
+    "epoch": 3,
+    "macro_f1": 0.702531243322011,
+    "accuracy": 0.7156916347731
+  },
+  "test": {
+    "accuracy": 0.7096468875136512,
+    "macro_f1": 0.6919964396086712
+  },
+  "test_other_schemes": {
+    "v2": {
+      "accuracy": 0.6275209319257372,
+      "macro_f1": 0.6321185208787826
+    },
+    "v3": {
+      "accuracy": 0.49705132872224245,
+      "macro_f1": 0.47739438102581894
+    },
+    "v4": {
+      "accuracy": 0.38937022206042954,
+      "macro_f1": 0.38524706583798995
+    }
+  },
+  "peak_gpu_gib": 5.343437671661377,
+  "wall_seconds": 1601.703392982483
+}

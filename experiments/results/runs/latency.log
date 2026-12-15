@@ -1,0 +1,34 @@
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights:  54%|█████▍    | 213/393 [00:00<00:00, 1996.67it/s]Loading weights: 100%|██████████| 393/393 [00:00<00:00, 1976.68it/s]
+Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]Loading weights: 100%|██████████| 389/389 [00:00<00:00, 5427.04it/s]
+[transformers] [1mXLMRobertaForSequenceClassification LOAD REPORT[0m from: FacebookAI/xlm-roberta-large
+Key                         | Status     | 
+----------------------------+------------+-
+roberta.pooler.dense.weight | UNEXPECTED | 
+lm_head.bias                | UNEXPECTED | 
+lm_head.layer_norm.bias     | UNEXPECTED | 
+lm_head.dense.bias          | UNEXPECTED | 
+lm_head.layer_norm.weight   | UNEXPECTED | 
+lm_head.dense.weight        | UNEXPECTED | 
+roberta.pooler.dense.bias   | UNEXPECTED | 
+classifier.out_proj.bias    | MISSING    | 
+classifier.out_proj.weight  | MISSING    | 
+classifier.dense.bias       | MISSING    | 
+classifier.dense.weight     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+pruned gpu 1 10.53 ms
+pruned gpu 8 6.73 ms
+pruned gpu 32 6.38 ms
+pruned gpu 64 6.43 ms
+pruned cpu 1 326.1 ms
+pruned cpu 8 300.3 ms
+pruned cpu 32 413.9 ms
+full gpu 1 10.83 ms
+full gpu 8 6.72 ms
+full gpu 32 6.38 ms
+full gpu 64 6.43 ms
+full cpu 1 334.2 ms
+full cpu 8 321.0 ms
+full cpu 32 434.8 ms
