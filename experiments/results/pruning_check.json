@@ -1,0 +1,11 @@
+{
+  "model": "XLM-RoBERTa architecture, 2 layers, width 64, full 250,002-entry vocabulary",
+  "steps": 100,
+  "batch": 8,
+  "test_snapshots": 200,
+  "precision": "float64",
+  "max_abs_logit_diff": 0.0,
+  "argmax_agreement": 1.0,
+  "logit_scale": 1.5228227815769417,
+  "seconds": 26.281164407730103
+}

@@ -1,0 +1,60 @@
+rows: fit 48420 | val 6948 | test 14532
+
+Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]
+Loading weights:  93%|█████████▎| 363/389 [00:00<00:00, 3626.52it/s]
+Loading weights: 100%|██████████| 389/389 [00:00<00:00, 3844.01it/s]
+[transformers] [1mXLMRobertaForSequenceClassification LOAD REPORT[0m from: FacebookAI/xlm-roberta-large
+Key                         | Status     | 
+----------------------------+------------+-
+lm_head.dense.bias          | UNEXPECTED | 
+roberta.pooler.dense.bias   | UNEXPECTED | 
+lm_head.layer_norm.weight   | UNEXPECTED | 
+lm_head.layer_norm.bias     | UNEXPECTED | 
+lm_head.dense.weight        | UNEXPECTED | 
+roberta.pooler.dense.weight | UNEXPECTED | 
+lm_head.bias                | UNEXPECTED | 
+classifier.out_proj.bias    | MISSING    | 
+classifier.dense.bias       | MISSING    | 
+classifier.dense.weight     | MISSING    | 
+classifier.out_proj.weight  | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+params 320591886 (full 559904782), vocab 16298 (full 250002), oov {'fit': 0.0, 'val': 0.006566706721024674, 'test': 0.0053735574116288215}
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+epoch 1 batch 200/3027 loss 2.2894  13.9 rows/s
+epoch 1 batch 400/3027 loss 2.0980  14.0 rows/s
+epoch 1 batch 600/3027 loss 1.9464  13.9 rows/s
+epoch 1 batch 800/3027 loss 1.8506  14.0 rows/s
+epoch 1 batch 1000/3027 loss 1.7901  14.0 rows/s
+epoch 1 batch 1200/3027 loss 1.7387  14.0 rows/s
+epoch 1 batch 1400/3027 loss 1.7061  13.9 rows/s
+epoch 1 batch 1600/3027 loss 1.6774  13.8 rows/s
+epoch 1 batch 1800/3027 loss 1.6490  13.7 rows/s
+epoch 1 batch 2000/3027 loss 1.6288  13.7 rows/s
+epoch 1 batch 2200/3027 loss 1.6099  13.7 rows/s
+epoch 1 batch 2400/3027 loss 1.5965  13.6 rows/s
+epoch 1 batch 2600/3027 loss 1.5823  13.7 rows/s
+epoch 1 batch 2800/3027 loss 1.5677  13.7 rows/s
+epoch 1 batch 3000/3027 loss 1.5581  13.7 rows/s
+epoch 1 batch 3027/3027 loss 1.5563  13.7 rows/s
+epoch 1  val acc 0.5066  macroF1 0.4417
+epoch 2 batch 200/3027 loss 1.3626  11.5 rows/s
+epoch 2 batch 400/3027 loss 1.3583  11.5 rows/s
+epoch 2 batch 600/3027 loss 1.3551  11.7 rows/s
+epoch 2 batch 800/3027 loss 1.3649  11.1 rows/s
+epoch 2 batch 1000/3027 loss 1.3565  11.1 rows/s
+epoch 2 batch 1200/3027 loss 1.3537  11.4 rows/s
+epoch 2 batch 1400/3027 loss 1.3507  11.4 rows/s
+epoch 2 batch 1600/3027 loss 1.3468  11.5 rows/s
+epoch 2 batch 1800/3027 loss 1.3461  11.2 rows/s
+epoch 2 batch 2000/3027 loss 1.3447  11.2 rows/s
+epoch 2 batch 2200/3027 loss 1.3410  11.2 rows/s
+epoch 2 batch 2400/3027 loss 1.3368  11.3 rows/s
+epoch 2 batch 2600/3027 loss 1.3359  11.4 rows/s
+epoch 2 batch 2800/3027 loss 1.3324  11.4 rows/s
+epoch 2 batch 3000/3027 loss 1.3324  11.4 rows/s
+epoch 2 batch 3027/3027 loss 1.3332  11.4 rows/s
+epoch 2  val acc 0.5197  macroF1 0.4452
+TEST acc 0.5108 macroF1 0.3895 | best epoch 2 | 157.0 min

@@ -1,0 +1,57 @@
+{
+  "snapshots": 70000,
+  "sessions": 9429,
+  "ceiling": 0.8653,
+  "curve": [
+    {
+      "d": 1,
+      "resolved": 58326,
+      "coverage": 0.8332285714285714,
+      "precision": 1.0
+    },
+    {
+      "d": 2,
+      "resolved": 60271,
+      "coverage": 0.8610142857142857,
+      "precision": 1.0
+    },
+    {
+      "d": 3,
+      "resolved": 60515,
+      "coverage": 0.8645,
+      "precision": 1.0
+    },
+    {
+      "d": 4,
+      "resolved": 60547,
+      "coverage": 0.8649571428571429,
+      "precision": 1.0
+    },
+    {
+      "d": 5,
+      "resolved": 60553,
+      "coverage": 0.8650428571428571,
+      "precision": 1.0
+    },
+    {
+      "d": 6,
+      "resolved": 60553,
+      "coverage": 0.8650428571428571,
+      "precision": 1.0
+    }
+  ],
+  "unresolved_nonfinal": 18,
+  "test_audit": {
+    "test_rows": 13735,
+    "test_sessions": 1876,
+    "recovered": 11856,
+    "coverage": 0.8631962140516928,
+    "precision": 1.0,
+    "ceiling": 0.8634146341463415
+  },
+  "release_audit": {
+    "unreleased_steps_with_revealed_action": 3181,
+    "of_which_inside_session_gaps": 2661,
+    "hidden_test_size_announced": 30000
+  }
+}

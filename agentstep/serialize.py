@@ -121,7 +121,9 @@ def _outcome_tag(result_summary: Any) -> str:
 # with the model (models/model_config.json "serialization") rather than living in
 # the environment -- an env var here would silently reshape the input to a model
 # trained on something else, degrading accuracy with no error.
-SCHEMES = ("v1", "v2", "v3", "v4")
+SCHEMES = ("v1", "v2", "v3", "v4", "v4p")
+# v4p is v4 with the current prompt moved to the front, so that truncation at
+# the subword limit cuts the oldest context rather than the request.
 DEFAULT_SCHEME = "v1"
 
 # which arg carries the most signal for each action name
@@ -181,6 +183,10 @@ def serialize(sample: Dict[str, Any], scheme: str = DEFAULT_SCHEME) -> str:
     if scheme not in SCHEMES:
         raise ValueError("unknown serialization scheme %r; expected one of %s"
                          % (scheme, ", ".join(SCHEMES)))
+    if scheme == "v4p":
+        text = serialize(sample, "v4")
+        k = text.rfind("\n[PROMPT] ")
+        return text[k + 1:] + "\n" + text[:k]
     meta = sample.get("session_meta") or {}
     ws = meta.get("workspace") or {}
     history = sample.get("history") or []

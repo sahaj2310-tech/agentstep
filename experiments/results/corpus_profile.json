@@ -1,0 +1,219 @@
+{
+  "family_rows": {
+    "sim": 64975,
+    "au": 5025
+  },
+  "family_sessions": {
+    "sim": 8330,
+    "au": 1099
+  },
+  "au_bases": 485,
+  "au_variant_pairs_same_step": 3122,
+  "au_variant_prompt_similarity": 0.22600342734241136,
+  "au_variant_label_agreement": 0.24439461883408073,
+  "split_groups": 8815,
+  "label_share": {
+    "run_tests": 0.06515714285714286,
+    "read_file": 0.13224285714285713,
+    "web_search": 0.018185714285714284,
+    "respond_only": 0.07397142857142858,
+    "edit_file": 0.15958571428571428,
+    "run_bash": 0.0724,
+    "apply_patch": 0.0689,
+    "grep_search": 0.1416,
+    "ask_user": 0.038585714285714286,
+    "list_directory": 0.061842857142857144,
+    "plan_task": 0.038271428571428574,
+    "glob_pattern": 0.07548571428571428,
+    "lint_or_typecheck": 0.032614285714285714,
+    "write_file": 0.021157142857142857
+  },
+  "rows": 70000,
+  "sessions": 9429,
+  "steps_per_session_mean": 7.423904974016333,
+  "steps_per_session_max": 18,
+  "id_format_share": 0.9282142857142858,
+  "id_dates": {
+    "20260522": 64975
+  },
+  "sessions_with_contiguous_steps": 0.8219323364089511,
+  "sessions_with_step_gaps": 1679,
+  "sessions_starting_at_step_1": 0.9545020680878142,
+  "history_entries_max": 12,
+  "history_actions_max": 6,
+  "history_alternates_user_action": 1.0,
+  "turn_index_equals_step": 1.0,
+  "unique_prompts": 63257,
+  "unique_prompt_share": 0.9036714285714286,
+  "rows_with_repeated_prompt": 0.14997142857142856,
+  "repeated_prompt_majority_label_agreement": 0.7493808344446561,
+  "history_user_turns": 242532,
+  "history_user_turns_found_in_prompt_bank": 0.9596341926013887,
+  "top_prompts": [
+    [
+      "큰 도움이 됐어, 지금까지 진행한 내용 한번 정리해줄래?",
+      142
+    ],
+    [
+      "이 정도면 충분한 것 같아, 마무리하고 요약해줘",
+      93
+    ],
+    [
+      "오늘은 여기까지 하고 정리 좀 부탁해",
+      92
+    ],
+    [
+      "여기까지 하면 될 것 같아, 진행한 거 요약해줘",
+      86
+    ],
+    [
+      "이제 그만하고 정리만 해주면 될 것 같아",
+      84
+    ],
+    [
+      "this really helped, can you summarize what we got through?",
+      80
+    ],
+    [
+      "자 이제 마무리하자, 지금까지 한 거 요약해줘",
+      69
+    ],
+    [
+      "좋아 이제 마무리하고 지금까지 한 거 정리해줘",
+      67
+    ],
+    [
+      "that's enough for today — wrap it up and recap please",
+      56
+    ],
+    [
+      "ok I think we're done here — summarize what we did",
+      56
+    ]
+  ],
+  "prompts_containing_hangul": 0.7256,
+  "language_pref_vs_prompt_script": {
+    "ko|mixed": 35441,
+    "en|en": 17802,
+    "ko|ko": 9587,
+    "mixed|mixed": 4975,
+    "mixed|en": 1406,
+    "mixed|ko": 789
+  },
+  "respond_only_position": {
+    "last": 5178
+  },
+  "label_of_last_step": {
+    "respond_only": 5178,
+    "edit_file": 635,
+    "grep_search": 548,
+    "ask_user": 507,
+    "apply_patch": 470,
+    "read_file": 434,
+    "run_tests": 390,
+    "glob_pattern": 355,
+    "lint_or_typecheck": 287,
+    "run_bash": 284,
+    "list_directory": 104,
+    "web_search": 103,
+    "plan_task": 97,
+    "write_file": 37
+  },
+  "last_step_is_respond_only": 0.5491568565065225,
+  "prompt_mentions_ecosystem": 0.1392142857142857,
+  "ecosystem_conflict_given_mention": 0.12519240636223705,
+  "user_tier": {
+    "enterprise": 11319,
+    "pro": 37733,
+    "free": 20948
+  },
+  "ci_status": {
+    "passed": 28035,
+    "none": 19342,
+    "failed": 22623
+  },
+  "budget_min_mean_max": [
+    55,
+    92438.64275714285,
+    199741
+  ],
+  "distinct_language_mixes": 12,
+  "result_summary_templates": 2212,
+  "result_summary_top": [
+    [
+      "edit_file",
+      "ok; applied # edit (#+/#-) to <path>",
+      22072
+    ],
+    [
+      "read_file",
+      "ok; read <path> (#L)",
+      16775
+    ],
+    [
+      "grep_search",
+      "# matches in # files",
+      14222
+    ],
+    [
+      "apply_patch",
+      "ok; patched # files (#+/#-)",
+      12270
+    ],
+    [
+      "plan_task",
+      "plan with # steps drafted",
+      11727
+    ],
+    [
+      "ask_user",
+      "clarifying question sent to user",
+      9621
+    ],
+    [
+      "run_bash",
+      "exit=#; # lines of output",
+      7977
+    ],
+    [
+      "list_directory",
+      "# entries (# files, # dirs)",
+      7852
+    ],
+    [
+      "run_bash",
+      "ok; exit=#",
+      7747
+    ],
+    [
+      "run_tests",
+      "PASS: # tests passed",
+      4558
+    ],
+    [
+      "run_tests",
+      "PASS: #/# green",
+      4350
+    ],
+    [
+      "glob_pattern",
+      "# files matched '**/*.py'",
+      4139
+    ],
+    [
+      "web_search",
+      "# results retrieved",
+      3586
+    ],
+    [
+      "write_file",
+      "ok; wrote <path> (# lines)",
+      3577
+    ],
+    [
+      "write_file",
+      "ok; new file <path>",
+      3258
+    ]
+  ]
+}

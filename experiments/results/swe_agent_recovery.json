@@ -1,0 +1,37 @@
+{
+  "source": "nebius/SWE-agent-trajectories",
+  "trajectories": 80035,
+  "turns": 2115623,
+  "trajectories_with_text_only_mid": 13,
+  "text_only_mid": 148,
+  "text_only_last": 1,
+  "label_distribution": {
+    "edit_file": 632072,
+    "run_bash": 480551,
+    "read_file": 386643,
+    "grep_search": 286690,
+    "list_directory": 94437,
+    "glob_pattern": 89497,
+    "write_file": 78351,
+    "respond_only": 53237,
+    "run_tests": 10919,
+    "lint_or_typecheck": 3181,
+    "apply_patch": 45
+  },
+  "recovery": {
+    "raw": {
+      "resolved": 2035588,
+      "correct": 2035440,
+      "precision": 0.9999272937352746,
+      "coverage": 0.9621695358766661,
+      "ceiling": 0.9621695358766661
+    },
+    "per_turn": {
+      "resolved": 2035588,
+      "correct": 2035588,
+      "precision": 1.0,
+      "coverage": 0.9621695358766661,
+      "ceiling": 0.9621695358766661
+    }
+  }
+}

@@ -1,0 +1,386 @@
+{
+ "structured_openhands": {
+  "turns_with_call": 4316756,
+  "shell": 2197277,
+  "structured_share": 0.49098883513453156
+ },
+ "obs_openhands": {
+  "n_turns": 2197277,
+  "n_with_signature": 448291,
+  "agreement": 0.9692164241530613,
+  "per_signature": {
+   "run_tests": {
+    "n_signature": 415006,
+    "rule_agrees": 402878,
+    "n_rule": 479505,
+    "rule_with_signature": 402878,
+    "agreement": 0.9707763261254054,
+    "signature_share_of_rule": 0.8401956183981397
+   },
+   "lint_or_typecheck": {
+    "n_signature": 2389,
+    "rule_agrees": 1200,
+    "n_rule": 3906,
+    "rule_with_signature": 1200,
+    "agreement": 0.5023022185014651,
+    "signature_share_of_rule": 0.30721966205837176
+   },
+   "grep_search": {
+    "n_signature": 30896,
+    "rule_agrees": 30413,
+    "n_rule": 507249,
+    "rule_with_signature": 30413,
+    "agreement": 0.9843669083376488,
+    "signature_share_of_rule": 0.05995674708082224
+   }
+  },
+  "causes": {
+   "suite_run_by_script": 10101,
+   "other": 1979,
+   "report_like_output": 1307,
+   "unlisted_test_runner": 413
+  },
+  "disagreements": [
+   {
+    "rule": "run_bash",
+    "signature": "run_tests",
+    "count": 12097,
+    "examples": [
+     "cd /workspace/tobymao__sqlglot__18.6 && make unit | head -20",
+     "cd /workspace/NCAS-CMS__cfdm__1.8/cfdm/test && python run_tests.py --help",
+     "cd /workspace/stefankoegl__python-json-patch__1.25 && python ext_tests.py ../json-patch-tests/tests.json"
+    ]
+   },
+   {
+    "rule": "run_bash",
+    "signature": "lint_or_typecheck",
+    "count": 1054,
+    "examples": [
+     "cd /workspace/PyCQA__pyflakes__2.1 && python reproduce_issue.py",
+     "cd /workspace/PyCQA__pyflakes__2.1 && python reproduce_issue.py",
+     "cd /workspace/PyCQA__pyflakes__2.1 && python test_edge_cases.py"
+    ]
+   },
+   {
+    "rule": "run_bash",
+    "signature": "grep_search",
+    "count": 179,
+    "examples": [
+     "cd /workspace/NREL__hescore-hpxml__6.2 && xmllint --noout --schema hescorehpxml/schemas/hpxml-2.3.0/HPXML.xsd test_zip_plus_4.xml",
+     "cd /workspace/jackdewinter__pymarkdown__0.9 && python main.py scan examples/example-1.md",
+     "cd /workspace/cpplint__cpplint__2.0 && python cpplint.py test_c_files.c"
+    ]
+   },
+   {
+    "rule": "glob_pattern",
+    "signature": "grep_search",
+    "count": 159,
+    "examples": [
+     "cd /workspace/Kozea__WeasyPrint__64.1 && find . -name \"*.py\" | xargs grep -n \"kern\"",
+     "cd /workspace/Pylons__webob__1.6 && find . -name \"*.py\" | xargs grep -n \"PATH_SAFE\" | grep -v test",
+     "cd /workspace/getsentry__sentry-python__2.18 && find tests/ -name \"*.py\" -exec grep -Hn \"sentry_sdk.init(\" {} \\;"
+    ]
+   },
+   {
+    "rule": "run_tests",
+    "signature": "lint_or_typecheck",
+    "count": 97,
+    "examples": [
+     "cd /workspace/Skyscanner__cfripper__0.11 && make test",
+     "cd /workspace/ESMValGroup__ESMValCore__2.11 && python -m pytest tests/integration/preprocessor/_io/test_concatenate.py tests/unit/test_dataset.py --tb=short -q",
+     "cd /workspace/ESMValGroup__ESMValCore__2.10 && python -m pytest tests/unit/recipe/test_recipe.py -x --tb=short -q"
+    ]
+   },
+   {
+    "rule": "lint_or_typecheck",
+    "signature": "grep_search",
+    "count": 74,
+    "examples": [
+     "cd /workspace/PyCQA__pyflakes__2.1 && python -m pyflakes reproduce_issue1.py",
+     "cd /workspace/PyCQA__pyflakes__2.1 && python -m pyflakes reproduce_issue2.py",
+     "cd /workspace/PyCQA__pyflakes__2.1 && python -m pyflakes test_simple_class.py"
+    ]
+   },
+   {
+    "rule": "run_tests",
+    "signature": "grep_search",
+    "count": 69,
+    "examples": [
+     "cd /workspace/tox-dev__tox__4.0 && grep -rn \"commands\" src/tox/tox_env/ | head -10",
+     "cd /workspace/tox-dev__tox__4.0 && grep -rn \"expand_env_with_negation\" src/tox/ --include=\"*.py\"",
+     "cd /workspace/cwacek__python-jsonschema-objects__0.3 && grep -rn \"@pytest.fixture\" test/*.py | head -10"
+    ]
+   },
+   {
+    "rule": "glob_pattern",
+    "signature": "run_tests",
+    "count": 20,
+    "examples": [
+     "cd /workspace/theavey__ParaTemp__0.0 && find . -name \"*.h5\" -delete && python -m pytest tests/test_coordinate_analysis.py -v --tb=short",
+     "cd /workspace/Textualize__textual__0.13 && find tests/ -name \"test_*.py\" -not -path \"*/devtools/*\" -not -path \"*/snapshot_tests/*\" | head -5 | xargs python -m p",
+     "find /workspace/unt-libraries__django-invite__1.11 -name \"*.html\" | xargs grep -l \"An email was sent\""
+    ]
+   },
+   {
+    "rule": "grep_search",
+    "signature": "lint_or_typecheck",
+    "count": 18,
+    "examples": [
+     "cd /workspace/PyCQA__pyflakes__2.0 && grep -r \"__annotations__\" .",
+     "cd /workspace/PyCQA__pyflakes__2.0 && grep -r \"__annotations__\" . --exclude-dir=.git",
+     "cd /workspace/PyCQA__pyflakes__2.0 && grep -r \"__annotations__\" ."
+    ]
+   },
+   {
+    "rule": "write_file",
+    "signature": "lint_or_typecheck",
+    "count": 12,
+    "examples": [
+     "cd /workspace/psf__black__24.1 && echo \"print('hello')\" > test_file.py && python -m black --check test_file.py",
+     "cd /tmp && echo \"def func(): ...\" > test_e704.py && flake8 --select=E704 test_e704.py",
+     "cd /workspace/asottile__yesqa__1.2 && echo 'def foo(w: Sequence[int], x: Sequence[int], y: int, z: int) -> bar: ...' > test_long_line.py && python -m flake8 tes"
+    ]
+   },
+   {
+    "rule": "edit_file",
+    "signature": "lint_or_typecheck",
+    "count": 5,
+    "examples": [
+     "cd /workspace/deppen8__pandas-vet__0.2 && echo \"\" >> test_file2.py && flake8 test_file2.py",
+     "cd /workspace/jamescooke__flake8-aaa__0.1 && echo \"\" >> debug_test.py && flake8 debug_test.py",
+     "cd /workspace/jamescooke__flake8-aaa__0.1 && sed -i 's/[[:space:]]*$//' debug_test.py && echo \"\" >> debug_test.py && flake8 debug_test.py"
+    ]
+   },
+   {
+    "rule": "list_directory",
+    "signature": "run_tests",
+    "count": 5,
+    "examples": [
+     "cd /workspace/stuartmccoll__gitlab-changelog-generator__1.0 && ls -la",
+     "cd /workspace/glotzerlab__signac__1.3 && ls tests/test_synced* && python -m pytest tests/test_synced_attrdict.py -v",
+     "cd /workspace/roaldnefs__salt-lint__0.0 && ls tests/unit/*.py | xargs -n1 python -m unittest"
+    ]
+   },
+   {
+    "rule": "read_file",
+    "signature": "lint_or_typecheck",
+    "count": 3,
+    "examples": [
+     "cd /workspace/psf__black__21.120 && cat test_pm_code.py | python -m black --fast -",
+     "cd /workspace/psf__black__21.120 && cat test_pm_code.py | python -m black --fast --target-version py310 -",
+     "cd /tmp && cat test.py | black --stdin-filename=test.py -"
+    ]
+   },
+   {
+    "rule": "grep_search",
+    "signature": "run_tests",
+    "count": 2,
+    "examples": [
+     "cd /workspace/PermutaTriangle__Tilings__2.0 && grep -r \"0123\\|1234\" tests/ --include=\"*.py\"",
+     "grep -A 10 -B 5 -i \"test\" /workspace/einsteinpy__einsteinpy__0.2/README.rst"
+    ]
+   },
+   {
+    "rule": "write_file",
+    "signature": "grep_search",
+    "count": 2,
+    "examples": [
+     "cd /workspace/jackdewinter__pymarkdown__0.9 && echo ' > > + > item' > temp_test.md && python -m pymarkdown scan temp_test.md && rm temp_test.md",
+     "cd /workspace/jackdewinter__pymarkdown__0.9 && echo -e \"* Item 1\\n * Item 2\" > /tmp/test_ul.md && python -m pymarkdown --disable-rules md029,md041 scan /tmp/tes"
+    ]
+   },
+   {
+    "rule": "read_file",
+    "signature": "run_tests",
+    "count": 2,
+    "examples": [
+     "cd /workspace/cdent__gabbi__1.28 && cat test_stdin.yaml | python -m gabbi.runner localhost:8001",
+     "cd /workspace/jmcnamara__XlsxWriter__3.0 && tail -20 test_results.txt"
+    ]
+   },
+   {
+    "rule": "write_file",
+    "signature": "run_tests",
+    "count": 1,
+    "examples": [
+     "cd /workspace/nose-devs__nose2__0.9 && echo \"[profiler]\" > test_prof.cfg && echo \"restrict = 10\" >> test_prof.cfg && python -m nose2 --plugin=nose2.plugins.prof"
+    ]
+   },
+   {
+    "rule": "lint_or_typecheck",
+    "signature": "run_tests",
+    "count": 1,
+    "examples": [
+     "cd /workspace/showyourwork__showyourwork__0.4 && python -m py_compile src/showyourwork/cli/commands/clean.py"
+    ]
+   }
+  ]
+ },
+ "obs_swe": {
+  "n_turns": 634530,
+  "n_with_signature": 12653,
+  "agreement": 0.8447008614557813,
+  "per_signature": {
+   "run_tests": {
+    "n_signature": 10553,
+    "rule_agrees": 8762,
+    "n_rule": 10919,
+    "rule_with_signature": 8762,
+    "agreement": 0.8302852269496825,
+    "signature_share_of_rule": 0.8024544372195256
+   },
+   "lint_or_typecheck": {
+    "n_signature": 2034,
+    "rule_agrees": 1911,
+    "n_rule": 3181,
+    "rule_with_signature": 1911,
+    "agreement": 0.93952802359882,
+    "signature_share_of_rule": 0.6007544797233574
+   },
+   "grep_search": {
+    "n_signature": 66,
+    "rule_agrees": 15,
+    "n_rule": 23253,
+    "rule_with_signature": 15,
+    "agreement": 0.22727272727272727,
+    "signature_share_of_rule": 0.0006450780544445878
+   }
+  },
+  "causes": {
+   "suite_run_by_script": 1544,
+   "unlisted_test_runner": 195,
+   "report_like_output": 159,
+   "other": 67
+  },
+  "disagreements": [
+   {
+    "rule": "run_bash",
+    "signature": "run_tests",
+    "count": 1766,
+    "examples": [
+     "python test_parse_vdj_paths.py",
+     "python test_parse_vdj_paths.py",
+     "python test_parse_vdj_paths.py"
+    ]
+   },
+   {
+    "rule": "run_bash",
+    "signature": "lint_or_typecheck",
+    "count": 110,
+    "examples": [
+     "echo \"test_duplicate_exceptions.py:3:1: B015 Duplicate exception: ValueError\" echo \"test_duplicate_exceptions.py:10:1: B015 Duplicate exception: ValueError\"",
+     "python reproduce.py",
+     "python reproduce.py"
+    ]
+   },
+   {
+    "rule": "lint_or_typecheck",
+    "signature": "grep_search",
+    "count": 27,
+    "examples": [
+     "pyflakes reproduce.py",
+     "pyflakes reproduce.py",
+     "pyflakes reproduce.py"
+    ]
+   },
+   {
+    "rule": "run_bash",
+    "signature": "grep_search",
+    "count": 22,
+    "examples": [
+     "pyicontract-lint reproduce.py",
+     "pyicontract-lint reproduce.py",
+     "pyicontract-lint reproduce.py"
+    ]
+   },
+   {
+    "rule": "list_directory",
+    "signature": "run_tests",
+    "count": 15,
+    "examples": [
+     "ls tests | grep -v test_mypy.py | xargs -I {} python -m unittest tests/{}",
+     "ls tests | grep test_ | grep -v test_mypy.py | xargs -I {} python -m unittest tests/{}",
+     "ls tests | grep -v test_mypy.py | xargs -I {} python -m unittest tests/{}"
+    ]
+   },
+   {
+    "rule": "run_tests",
+    "signature": "lint_or_typecheck",
+    "count": 13,
+    "examples": [
+     "tox",
+     "tox",
+     "tox -e qa"
+    ]
+   },
+   {
+    "rule": "lint_or_typecheck",
+    "signature": "run_tests",
+    "count": 10,
+    "examples": [
+     "python -m pyflakes.test.test_invalid_print",
+     "python -m pyflakes.test.test_name_handling",
+     "python -m pyflakes.test.test_name_handling"
+    ]
+   },
+   {
+    "rule": "glob_pattern",
+    "signature": "grep_search",
+    "count": 2,
+    "examples": [
+     "find src -name \"*.*\" -exec grep -n \"travel\" {} +",
+     "find /dvc -name \"*test*.py\" -exec grep -n \"def test_untracked\" {} +"
+    ]
+   }
+  ]
+ },
+ "obsfix": {
+  "changed": 230,
+  "snapshots": 69900,
+  "changed_share": 0.003290414878397711,
+  "changes": [
+   {
+    "rule": "run_bash",
+    "output": "run_tests",
+    "count": 221
+   },
+   {
+    "rule": "lint_or_typecheck",
+    "output": "grep_search",
+    "count": 6
+   },
+   {
+    "rule": "run_tests",
+    "output": "grep_search",
+    "count": 2
+   },
+   {
+    "rule": "run_bash",
+    "output": "lint_or_typecheck",
+    "count": 1
+   }
+  ]
+ },
+ "obsfix_swe": {
+  "changed": 38,
+  "snapshots": 61319,
+  "changed_share": 0.000619710040933479,
+  "changes": [
+   {
+    "rule": "run_bash",
+    "output": "run_tests",
+    "count": 34
+   },
+   {
+    "rule": "run_bash",
+    "output": "lint_or_typecheck",
+    "count": 3
+   },
+   {
+    "rule": "glob_pattern",
+    "output": "grep_search",
+    "count": 1
+   }
+  ]
+ }
+}
